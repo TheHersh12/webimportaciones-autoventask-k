@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Importadora y Autoventas K.&K.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+color:#ffd700;
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+/* HERO */
+
+.hero{
+height:85vh;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:12px 28px;
+background:#ffd700;
+border:none;
+color:black;
+font-weight:600;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* CATALOGO */
+
+.catalogo{
+padding:80px 10%;
+}
+
+.catalogo h2{
+text-align:center;
+margin-bottom:40px;
+font-size:36px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1a1a1a;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card-body h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#ffd700;
+font-weight:600;
+margin-bottom:15px;
+}
+
+/* IMPORTACION */
+
+.importacion{
+padding:80px 10%;
+background:#151515;
+text-align:center;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+/* OPINIONES */
+
+.reviews{
+padding:80px 10%;
+}
+
+.review-card{
+background:#1a1a1a;
+padding:25px;
+border-radius:10px;
+}
+
+.stars{
+color:#ffd700;
+margin-top:10px;
+}
+
+/* CONTACTO */
+
+.contact{
+padding:80px 10%;
+background:#151515;
+text-align:center;
+}
+
+.whatsapp{
+margin-top:20px;
+display:inline-block;
+background:#25D366;
+padding:14px 30px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#0a0a0a;
+margin-top:40px;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>K.&K. Autoventas</h1>
+
+<ul>
+<li><a href="#">Inicio</a></li>
+<li><a href="#catalogo">Vehículos</a></li>
+<li><a href="#importacion">Importación</a></li>
+<li><a href="#reviews">Opiniones</a></li>
+<li><a href="#contact">Contacto</a></li>
+</ul>
+</nav>
+
+
+<section class="hero">
+
+<div>
+<h2>Importadora y Autoventas K.&K.</h2>
+
+<p>Importación y venta de vehículos 🇺🇸 > 🇬🇹</p>
+
+<button class="btn">Ver Vehículos</button>
+
+</div>
+
+</section>
+
+
+<section class="catalogo" id="catalogo">
+
+<h2>Vehículos Disponibles</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a">
+<div class="card-body">
+<h3>Toyota Corolla 2022</h3>
+<p class="price">$15,500</p>
+<button class="btn">Consultar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549921296-3c2b7c9a67d0">
+<div class="card-body">
+<h3>Honda Civic 2021</h3>
+<p class="price">$16,800</p>
+<button class="btn">Consultar</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+<div class="card-body">
+<h3>Ford Mustang</h3>
+<p class="price">$28,000</p>
+<button class="btn">Consultar</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="importacion" id="importacion">
+
+<h2>Proceso de Importación</h2>
+
+<div class="steps">
+
+<div>
+<h3>1</h3>
+<p>Buscamos tu vehículo en USA</p>
+</div>
+
+<div>
+<h3>2</h3>
+<p>Compra segura</p>
+</div>
+
+<div>
+<h3>3</h3>
+<p>Transporte internacional</p>
+</div>
+
+<div>
+<h3>4</h3>
+<p>Nacionalización</p>
+</div>
+
+<div>
+<h3>5</h3>
+<p>Entrega en Guatemala</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="reviews" id="reviews">
+
+<h2>Opiniones de Clientes</h2>
+
+<div class="grid">
+
+<div class="review-card">
+<p>Excelente servicio, mi carro llegó en perfecto estado.</p>
+<div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+<p>Muy confiables para importar vehículos.</p>
+<div class="stars">★★★★★</div>
+</div>
+
+<div class="review-card">
+<p>Precios justos y atención rápida.</p>
+<div class="stars">★★★★☆</div>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contáctanos</h2>
+
+<p>Importadora y venta de vehículos desde USA hacia Guatemala</p>
+
+<a class="whatsapp" href="https://wa.me/50237616538">
+Contactar por WhatsApp
+</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Importadora y Autoventas K.&K.</p>
+
+</footer>
+
+
+</body>
+</html>
